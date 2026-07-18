@@ -1,0 +1,359 @@
+# ============================================================================
+# VALIHA MUSIC PLAYER - THEME VEZO
+# ============================================================================
+# Thème officiel pour Valiha Music Player sur Mikea OS
+# Inspiré des couleurs du navigateur Vezo Browser
+# ============================================================================
+
+[Theme]
+name = Vezo
+version = 1.0
+author = Mikea OS Team
+description = Thème officiel Vezo pour Valiha Music Player
+
+# ============================================================================
+# COULEURS PRINCIPALES
+# ============================================================================
+
+[Colors]
+# Interface
+primary = #2F80FF
+accent = #00D4FF
+bg_primary = #080A0F
+bg_surface = #161B22
+bg_card = #1C2430
+bg_hover = #2D333B
+
+# Texte
+text_primary = #F5F7FA
+text_secondary = #8B95A9
+text_muted = #586069
+text_link = #2F80FF
+
+# Bordures
+border = #2D333B
+border_light = #3D444D
+border_dark = #1C2430
+
+# ============================================================================
+# AUDIO - ÉLÉMENTS SPÉCIFIQUES
+# ============================================================================
+
+[Audio]
+# Barre de progression
+progress_bar = #2F80FF
+progress_bg = #2D333B
+progress_text = #F5F7FA
+
+# Barre de volume
+volume_bar = #4ECB71
+volume_bg = #2D333B
+volume_text = #F5F7FA
+
+# Vagues et visualisations
+wave_color = #00D4FF
+wave_bg = #080A0F
+wave_peak = #2F80FF
+
+# Égaliseur
+equalizer_band = #7B61FF
+equalizer_band_high = #00D4FF
+equalizer_band_low = #FF6B6B
+equalizer_bg = #161B22
+
+# ============================================================================
+# ÉTATS DE LECTURE
+# ============================================================================
+
+[States]
+# État de lecture
+playing = #4ECB71
+paused = #F5A623
+stopped = #FF6B6B
+buffering = #F5A623
+error = #FF6B6B
+
+# Sélection
+selected = #2F80FF
+selected_text = #F5F7FA
+selected_bg = #2F80FF33
+
+# Surbrillance
+highlight = #2F80FF22
+highlight_text = #F5F7FA
+
+# ============================================================================
+# PLAYLIST
+# ============================================================================
+
+[Playlist]
+# Éléments de la playlist
+item_normal = #F5F7FA
+item_hover = #2F80FF22
+item_selected = #2F80FF
+item_playing = #00D4FF
+item_playing_bg = #2F80FF33
+
+# Numéros
+number_color = #8B95A9
+number_playing = #00D4FF
+
+# Durée
+duration_color = #8B95A9
+duration_playing = #00D4FF
+
+# ============================================================================
+# BIBLIOTHÈQUE
+# ============================================================================
+
+[Library]
+# Dossiers et fichiers
+folder = #F5A623
+folder_text = #F5F7FA
+file = #8B95A9
+file_text = #F5F7FA
+
+# Types de fichiers
+audio_mp3 = #2F80FF
+audio_wav = #4ECB71
+audio_flac = #7B61FF
+audio_ogg = #F5A623
+audio_other = #8B95A9
+
+# ============================================================================
+# CONTROLES
+# ============================================================================
+
+[Controls]
+# Boutons
+button_normal = #F5F7FA
+button_hover = #2F80FF
+button_active = #00D4FF
+button_disabled = #586069
+
+# Icônes
+icon_normal = #F5F7FA
+icon_hover = #2F80FF
+icon_active = #00D4FF
+icon_disabled = #586069
+
+# Sliders
+slider_track = #2D333B
+slider_fill = #2F80FF
+slider_handle = #F5F7FA
+slider_handle_hover = #00D4FF
+
+# ============================================================================
+# STATUT ET INFORMATIONS
+# ============================================================================
+
+[Status]
+# Barre de statut
+status_bg = #161B22
+status_text = #8B95A9
+status_highlight = #F5F7FA
+
+# Informations
+info_title = #F5F7FA
+info_artist = #8B95A9
+info_album = #586069
+info_duration = #8B95A9
+
+# Temps
+time_current = #F5F7FA
+time_total = #8B95A9
+time_separator = #586069
+
+# ============================================================================
+# ÉGALISEUR
+# ============================================================================
+
+[Equalizer]
+# Bandes
+band_31 = #FF6B6B
+band_62 = #FF8C42
+band_125 = #F5A623
+band_250 = #F5D76E
+band_500 = #4ECB71
+band_1k = #2ECC71
+band_2k = #00D4FF
+band_4k = #2F80FF
+band_8k = #7B61FF
+band_16k = #9B59B6
+
+# Valeurs
+value_positive = #4ECB71
+value_negative = #FF6B6B
+value_zero = #8B95A9
+value_text = #F5F7FA
+
+# Fond
+eq_bg = #161B22
+eq_grid = #2D333B
+
+# ============================================================================
+# VISUALISATEUR
+# ============================================================================
+
+[Visualizer]
+# Types
+bars_color = #00D4FF
+bars_peak = #2F80FF
+bars_bg = #080A0F
+
+wave_color = #00D4FF
+wave_bg = #080A0F
+
+spectrum_color = #7B61FF
+spectrum_high = #2F80FF
+spectrum_low = #FF6B6B
+
+particles_color = #00D4FF
+particles_bg = #080A0F
+
+# ============================================================================
+# FENÊTRE ET BORDURES
+# ============================================================================
+
+[Window]
+# Fenêtre principale
+window_bg = #080A0F
+window_border = #2D333B
+window_title = #F5F7FA
+window_title_bg = #161B22
+
+# Panneaux
+panel_bg = #161B22
+panel_border = #2D333B
+panel_title = #F5F7FA
+panel_title_bg = #1C2430
+
+# Séparateurs
+separator = #2D333B
+separator_light = #3D444D
+
+# ============================================================================
+# SCROLLBARS
+# ============================================================================
+
+[Scrollbar]
+# Barre de défilement
+scrollbar_bg = #1C2430
+scrollbar_handle = #2F80FF
+scrollbar_handle_hover = #00D4FF
+scrollbar_track = #161B22
+
+# ============================================================================
+# TOOLTIPS ET POPUPS
+# ============================================================================
+
+[Tooltip]
+tooltip_bg = #161B22
+tooltip_border = #2D333B
+tooltip_text = #F5F7FA
+tooltip_shadow = #00000044
+
+# ============================================================================
+# MENUS
+# ============================================================================
+
+[Menu]
+menu_bg = #161B22
+menu_border = #2D333B
+menu_text = #F5F7FA
+menu_hover = #2F80FF
+menu_hover_text = #F5F7FA
+menu_separator = #2D333B
+menu_disabled = #586069
+menu_shortcut = #8B95A9
+
+# ============================================================================
+# DIALOGUES
+# ============================================================================
+
+[Dialog]
+dialog_bg = #161B22
+dialog_border = #2D333B
+dialog_title = #F5F7FA
+dialog_title_bg = #1C2430
+dialog_text = #F5F7FA
+dialog_button = #2F80FF
+dialog_button_hover = #00D4FF
+dialog_button_text = #F5F7FA
+
+# ============================================================================
+# NOTIFICATIONS
+# ============================================================================
+
+[Notification]
+notification_bg = #161B22
+notification_border = #2F80FF
+notification_text = #F5F7FA
+notification_info = #2F80FF
+notification_success = #4ECB71
+notification_warning = #F5A623
+notification_error = #FF6B6B
+
+# ============================================================================
+# FONTS
+# ============================================================================
+
+[Fonts]
+# Polices
+font_family = -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif
+font_size = 14
+font_title_size = 18
+font_small_size = 12
+font_mono = "JetBrains Mono", "Fira Code", "Cascadia Code", monospace
+
+# Poids
+font_weight_normal = 400
+font_weight_bold = 700
+font_weight_light = 300
+
+# ============================================================================
+# DIMENSIONS ET ESPACEMENTS
+# ============================================================================
+
+[Spacing]
+# Espacements
+padding_small = 4
+padding_medium = 8
+padding_large = 16
+margin_small = 4
+margin_medium = 8
+margin_large = 16
+gap_small = 4
+gap_medium = 8
+gap_large = 16
+
+# Tailles
+sidebar_width = 30
+playlist_height = 12
+visualizer_height = 8
+equalizer_height = 6
+controls_height = 8
+status_height = 3
+
+# Rayons
+radius_small = 4
+radius_medium = 8
+radius_large = 12
+
+# ============================================================================
+# ANIMATIONS
+# ============================================================================
+
+[Animations]
+# Durées
+duration_fast = 150
+duration_medium = 300
+duration_slow = 500
+
+# Types
+easing = ease-in-out
+transition = all
+
+# ============================================================================
+# FIN DU THÈME
+# ============================================================================
